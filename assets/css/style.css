@@ -1,7 +1,59 @@
-    .attribution {
-        font-size: 0.6875rem;
-        text-align: center;
-      }
-      .attribution a {
-        color: hsl(228, 45%, 44%);
-      }
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(47, 88%, 63%);
+  align-items: center;
+  justify-content: center;
+}
+article {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 100%);
+  width: 90%;
+  max-width: 375px;
+  border-radius: 20px;
+  padding: 24px;
+  gap: 24px;
+
+  .illustration {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    span {
+      display: inline-block;
+      background-color: hsl(47, 88%, 63%);
+      width: fit-content;
+      border-radius: 4px;
+      padding: 4px 12px;
+    }
+  }
+
+  .author {
+    display: flex;
+    gap: 12px;
+    img {
+      
+    }
+    p {
+      align-self: center;
+    }
+  }
+}
